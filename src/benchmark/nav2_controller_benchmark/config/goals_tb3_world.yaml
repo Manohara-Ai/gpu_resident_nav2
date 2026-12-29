@@ -1,0 +1,8 @@
+# Goal sequence for turtlebot3_world, in the `map` frame (robot starts at -2.0, -0.5).
+# Use a separate goals_<world>.yaml for every other world and pass it with --goals.
+goals:
+  - {name: A_center_gap,  x:  0.55, y: -0.55, yaw: 0.0}
+  - {name: B_far_right,   x:  1.80, y:  0.50, yaw: 1.57}
+  - {name: C_upper_gap,   x: -0.55, y:  0.55, yaw: 3.14}
+  - {name: D_left,        x: -1.80, y:  0.50, yaw: -1.57}
+  - {name: E_home,        x: -2.00, y: -0.50, yaw: 0.0}
