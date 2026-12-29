@@ -1,0 +1,33 @@
+# colcon output
+/build/
+/install/
+/log/
+
+# Python
+__pycache__/
+*.pyc
+
+# compiled experiment binaries
+/src/experiments/costmap_cpu
+/src/experiments/costmap_cuda
+/src/experiments/mppi_cpu
+/src/experiments/mppi_cuda
+
+# regenerable experiment output
+/src/experiments/results/**/*.raw
+
+# rosbags and archives
+/cpu_run/
+/gpu_run/
+*.mcap
+*.zip
+
+# benchmark clutter
+/results/demo/
+/results/**/logs/
+/results/**/*.pdf
+/results/**/*.json
+
+# editor settings and experiment plots
+.vscode/
+/src/experiments/results/*.pdf
