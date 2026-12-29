@@ -1,0 +1,13 @@
+Device: NVIDIA GeForce RTX 4050 Laptop GPU (CUDA MPPI, fully GPU-resident step)
+Compute Capability: 8.9
+Source Costmap: results/cuda/inflated.raw (60x60)
+Rollouts (K): 1536
+Horizon Steps (T): 40
+Iterations timed: 50
+Execution Time (ms): 0.0512576
+Execution Time (us): 51.2576
+Step latency p50 (us): 49.183
+Step latency p99 (us): 57.401
+First-step nominal cost (k=0): 4959.76
+First-step command: v=0.488779 m/s, w=0.560904 rad/s
+Output Command: v=0.944217 m/s, w=-0.198861 rad/s

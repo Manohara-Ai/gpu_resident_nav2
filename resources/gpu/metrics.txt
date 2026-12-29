@@ -1,0 +1,10 @@
+Device: NVIDIA GeForce RTX 4050 Laptop GPU
+Compute Capability: 8.9
+Grid: 60x60 @ 0.05 m, beams: 360
+Inflation: robot_radius=0.1803 inflation_radius=0.7517 cost_scaling_factor=3.6614
+Execution Time (ms): 0.029696
+Execution Time (us): 29.696
+Mean Absolute Error: 9.32417
+Max Absolute Error: 68
+Exact Matches: 870 (24.1667%)
+Within +/- 1 Cost: 1118 (31.0556%)

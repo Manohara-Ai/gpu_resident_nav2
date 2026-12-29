@@ -1,0 +1,7 @@
+Device: Host CPU (Single Thread C++)
+Execution Time (ms): 1.42007
+Execution Time (us): 1420.07
+Mean Absolute Error: 9.32417
+Max Absolute Error: 68
+Exact Matches: 870 (24.1667%)
+Within +/- 1 Cost: 1118 (31.0556%)

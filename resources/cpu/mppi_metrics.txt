@@ -1,0 +1,10 @@
+Device: Host CPU (OpenMP Parallel MPPI)
+Number of Threads: 16
+Source Costmap: results/cpu/inflated.raw
+Rollouts (K): 1536
+Horizon Steps (T): 40
+Execution Time (ms): 2.73955
+Execution Time (us): 2739.55
+First-step nominal cost (k=0): 4959.76
+First-step command: v=0.488779 m/s, w=0.560904 rad/s
+Output Command: v=0.771239 m/s, w=0.055597 rad/s
