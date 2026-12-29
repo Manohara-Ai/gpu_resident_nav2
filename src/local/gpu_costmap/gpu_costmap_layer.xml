@@ -1,0 +1,8 @@
+<class_libraries>
+  <library path="gpu_costmap_layer">
+    <class type="gpu_costmap::GpuCostmapLayer" base_class_type="nav2_costmap_2d::Layer">
+      <description>Builds the local costmap (scan marking + JFA inflation) on the GPU and
+        shares the device buffer with gpu_mppi_controller::GpuMPPI.</description>
+    </class>
+  </library>
+</class_libraries>

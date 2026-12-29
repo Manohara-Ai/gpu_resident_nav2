@@ -1,0 +1,8 @@
+<class_libraries>
+  <library path="gpu_mppi_controller">
+    <class type="gpu_mppi_controller::GpuMPPI" base_class_type="nav2_core::Controller">
+      <description>CUDA MPPI controller. Reads gpu_costmap::GpuCostmapLayer's device buffer
+        directly when present, otherwise uploads the CPU local costmap.</description>
+    </class>
+  </library>
+</class_libraries>
